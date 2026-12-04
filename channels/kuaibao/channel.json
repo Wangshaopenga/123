@@ -1,0 +1,94 @@
+{
+  "id": "kuaibao",
+  "name": "热点快报",
+  "slogan": "一分钟看懂天下事",
+  "audience": "想快速了解当天大事的上班族、学生",
+  "tone": "新闻主播式播报：简洁、客观、节奏快，不加个人评论",
+  "label": "本期涉及",
+  "deco": "HOT<br />NEWS",
+  "src": "信息来源：公开报道",
+  "hook": "count",
+  "hook_unit": "条热点",
+  "intro": "{name}，{date}。本期关注{categories}，共{n}条热点。",
+  "outro": "以上就是今天的热点，关注我，每天一分钟，看懂天下事。",
+  "items": [
+    3,
+    4
+  ],
+  "say_chars": [
+    35,
+    50
+  ],
+  "say_total": [
+    120,
+    170
+  ],
+  "max_seconds": 48,
+  "numbering": "spoken",
+  "hashtags": [
+    "热点快报",
+    "今日新闻"
+  ],
+  "schedule": {
+    "make": "08:00",
+    "publish": "09:00",
+    "days_ahead": 0
+  },
+  "theme": {
+    "flow": "#3a4fd8 0%, #7b3fd0 22%, #1f9cc4 45%, #d04a8c 68%, #4057e0 85%, #2bb3c8 100%",
+    "base": "#2a2f7a",
+    "glows": [
+      "#5b7cff",
+      "#ff5fa2",
+      "#22d3ee",
+      "#a855f7"
+    ],
+    "mark": "#ff4646",
+    "stops": [
+      [
+        0.0,
+        [
+          58,
+          79,
+          216
+        ]
+      ],
+      [
+        0.3,
+        [
+          123,
+          63,
+          208
+        ]
+      ],
+      [
+        0.6,
+        [
+          31,
+          156,
+          196
+        ]
+      ],
+      [
+        1.0,
+        [
+          208,
+          74,
+          140
+        ]
+      ]
+    ]
+  },
+  "collection": "热点快报",
+  "voice": {
+    "mood": "平稳",
+    "intro_mood": "轻快",
+    "outro_mood": "温暖"
+  },
+  "formats": [
+    "classic",
+    "immersive",
+    "kinetic",
+    "soft"
+  ]
+}

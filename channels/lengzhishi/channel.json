@@ -1,0 +1,94 @@
+{
+  "id": "lengzhishi",
+  "name": "一分钟冷知识",
+  "slogan": "每天涨一点知识",
+  "audience": "好奇心强的年轻人、学生",
+  "tone": "像跟朋友聊天：先抛问题勾起好奇，再揭晓答案，轻松有趣",
+  "label": "知识点",
+  "deco": "FUN<br />FACTS",
+  "src": "资料来源：公开资料",
+  "hook": "topic",
+  "intro": "{name}。今天聊聊{topic_say}。",
+  "outro": "涨知识了吗？关注我，每天一分钟，多懂一点。",
+  "items": [
+    3,
+    4
+  ],
+  "say_chars": [
+    35,
+    50
+  ],
+  "say_total": [
+    120,
+    170
+  ],
+  "max_seconds": 48,
+  "numbering": "none",
+  "hashtags": [
+    "冷知识",
+    "涨知识"
+  ],
+  "schedule": {
+    "make": "14:00",
+    "publish": "15:00",
+    "days_ahead": 0
+  },
+  "theme": {
+    "flow": "#065f46 0%, #0f766e 30%, #15803d 60%, #0e7490 100%",
+    "base": "#064e3b",
+    "glows": [
+      "#34d399",
+      "#22d3ee",
+      "#a3e635",
+      "#2dd4bf"
+    ],
+    "mark": "#a3e635",
+    "stops": [
+      [
+        0.0,
+        [
+          6,
+          95,
+          70
+        ]
+      ],
+      [
+        0.4,
+        [
+          15,
+          118,
+          110
+        ]
+      ],
+      [
+        0.7,
+        [
+          21,
+          128,
+          61
+        ]
+      ],
+      [
+        1.0,
+        [
+          14,
+          116,
+          144
+        ]
+      ]
+    ]
+  },
+  "collection": "一分钟冷知识",
+  "voice": {
+    "mood": "轻快",
+    "intro_mood": "惊讶",
+    "outro_mood": "轻快"
+  },
+  "formats": [
+    "classic",
+    "immersive",
+    "kinetic",
+    "quiz",
+    "soft"
+  ]
+}
